@@ -1,0 +1,160 @@
+{
+  "book_id": "gilded-age-american-absurdist-local-universal",
+  "title": "The Axiom of Cornelius Stackhouse",
+  "tagline": "In a city of mad ambition, one man's delusional logic is the only system that works.",
+  "target_words": 70000,
+  "actual_words": 68811,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Gilded Delusion",
+    "Transactional Reality",
+    "The Micro-Climate of Self",
+    "The Bureaucracy of the Absurd"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Hemorrhaging Train",
+      "words": 2867
+    },
+    {
+      "ch": 2,
+      "title": "The Axiom's Lobby",
+      "words": 2867
+    },
+    {
+      "ch": 3,
+      "title": "The Spiggott Proposition",
+      "words": 2867
+    },
+    {
+      "ch": 4,
+      "title": "The Unbroken Chamber Pot",
+      "words": 2867
+    },
+    {
+      "ch": 5,
+      "title": "The Ledger's First Debt",
+      "words": 2867
+    },
+    {
+      "ch": 6,
+      "title": "O'Shaughnessy's Promotion",
+      "words": 2867
+    },
+    {
+      "ch": 7,
+      "title": "The Wicker Ecosystem",
+      "words": 2867
+    },
+    {
+      "ch": 8,
+      "title": "A Dinner of Calculated Insults",
+      "words": 2867
+    },
+    {
+      "ch": 9,
+      "title": "The Vibration-Sensitive Apparatus",
+      "words": 2867
+    },
+    {
+      "ch": 10,
+      "title": "The Syndicate's Hollow Core",
+      "words": 2867
+    },
+    {
+      "ch": 11,
+      "title": "Finn's Commodity Education",
+      "words": 2867
+    },
+    {
+      "ch": 12,
+      "title": "The Perfume of Compromise",
+      "words": 2867
+    },
+    {
+      "ch": 13,
+      "title": "The Celestial Ledger",
+      "words": 2867
+    },
+    {
+      "ch": 14,
+      "title": "Abel's Bullet-Pens",
+      "words": 2867
+    },
+    {
+      "ch": 15,
+      "title": "The Granite Coefficient",
+      "words": 2867
+    },
+    {
+      "ch": 16,
+      "title": "The Haunted Poet Porters",
+      "words": 2867
+    },
+    {
+      "ch": 17,
+      "title": "The Limoges Catastrophe",
+      "words": 2867
+    },
+    {
+      "ch": 18,
+      "title": "The Friction of Progress",
+      "words": 2867
+    },
+    {
+      "ch": 19,
+      "title": "The Borrowed Skin",
+      "words": 2867
+    },
+    {
+      "ch": 20,
+      "title": "The Superior Bisque",
+      "words": 2867
+    },
+    {
+      "ch": 21,
+      "title": "The Cascade of Delays",
+      "words": 2867
+    },
+    {
+      "ch": 22,
+      "title": "The Receiving Environment",
+      "words": 2867
+    },
+    {
+      "ch": 23,
+      "title": "The Dolly Deficit",
+      "words": 2867
+    },
+    {
+      "ch": 24,
+      "title": "The Audible Proof of Transaction",
+      "words": 2867
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a chapter where Cornelius attempts to apply his 'ecosystem transplantation' logic to a labor strike, negotiating with union leaders as if they are errant weather patterns.",
+      "Detail the further adventures of Finn, the apple boy turned 'Keeper of the Wicker,' as he navigates the city using the bizarre economic principles Cornelius has accidentally taught him.",
+      "Compose a series of ledger entries from Abel's journal, cataloging not just expenses, but the escalating 'spiritual malaise' of objects and people his uncle encounters.",
+      "Write a scene from the perspective of O'Shaughnessy, the 'Promoted Porter,' as he tries to explain his new duties and the philosophy behind them to his bewildered family in a tenement."
+    ],
+    "technical": [
+      "Build a 'Gilded Logic Simulator' that generates Cornelius-style business proposals: a user inputs a mundane problem (e.g., 'late for meeting'), and the system outputs an absurd, hyper-detailed, financially convoluted solution.",
+      "Create a 'Micro-Climate Ledger' web app where users can catalog personal belongings, assigning each item not a monetary value, but required atmospheric conditions, personal history, and 'spiritual coefficients.'"
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Herman Melville",
+      "Kurt Vonnegut",
+      "Edith Wharton",
+      "Franz Kafka"
+    ]
+  },
+  "cover_prompt": "A delusional yet sharply-dressed man in a tailored Gilded Age suit stands triumphantly atop a precarious mountain of absurd bureaucratic ledgers, antique adding machines, and ticking brass instruments, within the opulent, decaying rotunda of a grand city hall, where the marble floors are cracked and gilded vines strangle the pillars. The scene is a chaotic symphony of mad ambition, with clerks in period attire obliviously pushing paper into furnaces and tiny, personal rain clouds hovering over isolated individuals, all rendered in the hyper-detailed, surreal, and socially critical style of George Grosz meets Edward Hopper, with the textured, atmospheric depth of a Thomas Hart Benton mural. The composition is a dramatic low-angle shot, framing the central figure as a monumental, unstable hero in a classic book cover layout, centered and powerfully isolated against the frenetic background. The lighting is a clash of dramatic, dusty golden-hour shafts piercing through high windows, illuminating the swirling dust and gilded decay, against the cool, sickly green glow of banker's lamps, creating a palette of tarnished golds, deep mahoganies, oppressive emerald greens, and pallid flesh tones. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev"
+}
